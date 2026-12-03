@@ -5,44 +5,44 @@
 ---
 
 <p align="center">
-  「Java是世界上最神圣的语言」<br/>
-  「服务器最忠诚的守护者」
+  "Java is the most sacred language in the world"<br/>
+  "The most loyal guardian of the server"
 </p>
 
 ---
 
-### 🥱 关于我
+### 🥱 About Me
 
-只是个爱折腾的 Minecraft 服务器管理员，会点 Java，平时喜欢：
+Just a Minecraft server administrator who loves tinkering, knows a bit of Java, and usually enjoys:
 
-- 🤓 翻翻服务器日志，检查服务器状态
-- 🤗 在 GitHub 上淘宝，给别人的项目点 star
-- 😄 写一些没什么用但是很好玩的小工具
+- 🤓 Browsing server logs and checking server status
+- 🤗 Treasure hunting on GitHub and starring other people's projects
+- 😄 Writing some useless but fun little tools
 
-尊崇「开源至上」，你的每一个 star 我都认真对待 ✨
+I uphold "open source above all", and I take every one of your stars seriously ✨
 
 ---
 
-### 😋 技术栈
+### 😋 Tech Stack
 
 <p align="center">
-  <strong>😚 开发语言</strong><br/>
+  <strong>😚 Development Languages</strong><br/>
   <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
 </p>
 
 <p align="center">
-  <strong>🤪 常用环境</strong><br/>
+  <strong>🤪 Common Environments</strong><br/>
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
   <img src="https://img.shields.io/badge/Android-34A853?style=for-the-badge&logo=android&logoColor=white" />
 </p>
 
 ---
 
-### 😜 所在组织
+### 😜 Organization
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=6C8EBF&center=true&vCenter=true&width=500&lines=Sucodesu" alt="Typing SVG" />
 </p>
 
-> **组织简介**  
-> *Sucodesu*: 自建组织，本人大多数仓库都在这里，欢迎来参观和交流。
+> **Organization Introduction**  
+> *Sucodesu*: A self-built organization where most of my repositories are located. Welcome to visit and communicate.
