@@ -5,8 +5,8 @@
 ---
 
 <p align="center">
-  "Java is the most sacred language in the world"<br/>
-  "The most loyal guardian of the server"
+  「 Java is the most sacred language in the world 」<br/>
+  「 The most loyal guardian of the server 」
 </p>
 
 ---
