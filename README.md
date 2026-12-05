@@ -33,7 +33,7 @@ I uphold "open source above all", and I take every one of your stars seriously â
 <p align="center">
   <strong>ðŸ¤ª Common Environments</strong><br/>
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
-  <img src="https://img.shields.io/badge/Android-34A853?style=for-the-badge&logo=android&logoColor=white" />
+  <img src="https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white" />
 </p>
 
 ---
